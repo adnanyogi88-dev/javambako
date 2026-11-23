@@ -18,7 +18,7 @@ Hubungan tembakau dan ketahanan pangan menyangkut bagaimana lahan, tenaga, modal
 
 ## Pisahkan ketersediaan dan kemampuan membeli
 
-Makanan dapat tersedia di pasar sementara sebagian keluarga tidak mampu membelinya. Karena itu, analisis perlu memeriksa kedua sisi. WHO mengangkat peralihan menuju tanaman pangan dalam pembahasan penghidupan petani. Namun, hasil di satu wilayah tetap perlu dibaca bersama harga, akses pasar, dan kondisi rumah tangga.
+Makanan dapat tersedia di pasar sementara sebagian keluarga tidak mampu membelinya. Karena itu, analisis perlu memeriksa kedua sisi. WHO mengangkat peralihan menuju tanaman pangan dalam pembahasan penghidupan petani. Namun, hasil di satu wilayah tetap perlu dibaca bersama harga, akses pasar, dan kondisi rumah tangga. Untuk melihat contoh kanal pasar digital di sektor pangan, kunjungi [Bos Pangan](https://bospangan.com/).
 
 ## Lihat penggunaan sumber daya
 
